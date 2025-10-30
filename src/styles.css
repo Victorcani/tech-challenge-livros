@@ -1,0 +1,31 @@
+:root{
+  --brand: #4f46e5;
+  --brand-2: #7c3aed;
+  --bg: #f6f7fb;
+  --radius: 1.25rem;
+  --shadow: 0 10px 25px rgba(2,6,23,.08);
+}
+html, body { background: var(--bg); }
+.hero {
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(79,70,229,.15), transparent 60%),
+              radial-gradient(1000px 500px at 90% 10%, rgba(124,58,237,.12), transparent 60%),
+              linear-gradient(180deg, #fff, #fff0);
+  border-bottom: 1px solid #e9ecef;
+}
+.glass {
+  background: rgba(255,255,255,.8);
+  backdrop-filter: blur(6px);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.card-soft {
+  border: 1px solid #eef0f4;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.btn-brand { background: linear-gradient(90deg, var(--brand), var(--brand-2)); border: none; }
+.btn-brand:hover { filter: brightness(.95); }
+.table thead th { background: #fff; position: sticky; top: 0; z-index: 1; }
+.badge-year { background: #eef2ff; color: #3730a3; }
+.empty { border: 2px dashed #d0d7e1; border-radius: var(--radius); padding: 2rem; background: #fff; }
+.toast-container { position: fixed; top: 1rem; right: 1rem; z-index: 1080; }

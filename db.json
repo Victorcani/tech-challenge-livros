@@ -1,0 +1,18 @@
+{
+  "livros": [
+    {
+      "id": "1",
+      "titulo": "Clean Code",
+      "autor": "Robert C. Martin",
+      "ano": 2008,
+      "isbn": "9780132350884"
+    },
+    {
+      "id": "2",
+      "titulo": "Refactoring",
+      "autor": "Martin Fowler",
+      "ano": 1999,
+      "isbn": "9780201485677"
+    }
+  ]
+}
